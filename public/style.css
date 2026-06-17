@@ -1,0 +1,102 @@
+body{
+font-family: Arial, sans-serif;
+}
+
+.hero{
+height:90vh;
+background:
+url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5")
+center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.overlay{
+background:rgba(0,0,0,0.5);
+padding:50px;
+border-radius:20px;
+}
+
+.overlay h1{
+font-size:60px;
+font-weight:bold;
+}
+
+.food-card{
+transition:0.3s;
+border:none;
+}
+
+.food-card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+height:250px;
+object-fit:cover;
+}
+
+.footer{
+background:#222;
+color:white;
+padding:30px;
+margin-top:50px;
+}
+.footer{
+background:#1e1e1e;
+color:white;
+padding-top:40px;
+}
+
+.footer h3,
+.footer h4{
+margin-bottom:20px;
+font-weight:bold;
+}
+
+.footer p{
+color:#d1d1d1;
+line-height:1.8;
+}
+
+.footer-link{
+text-decoration:none;
+color:#d1d1d1;
+display:block;
+margin-bottom:10px;
+transition:0.3s;
+}
+
+.footer-link:hover{
+color:#ffc107;
+padding-left:5px;
+}
+
+.footer hr{
+border:1px solid #555;
+}
+.service-hero{
+height:50vh;
+background:
+url("https://images.unsplash.com/photo-1554118811-1e0d58224f24")
+center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.service-card{
+transition:0.4s;
+overflow:hidden;
+border-radius:20px;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+.service-card img{
+height:250px;
+object-fit:cover;
+}
